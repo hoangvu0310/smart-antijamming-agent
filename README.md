@@ -20,7 +20,7 @@ MADDPG outperforms all baselines after ~450 episodes of training:
 | **MADDPG (Agent)** | **1.9488** | **~0.98+** | **~0.75+** |
 
 <p style="display: flex; justify-content: center; align-items: center;">
-  <img src="training_results_with_throughput_20251106_114235.png" width="80%" alt=""/>
+  <img src="training_results_with_throughput_20251106_114235.png" alt=""/>
 </p>
 
 ## Project Structure
